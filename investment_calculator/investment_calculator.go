@@ -36,7 +36,6 @@ func main() {
 	// fmt.Println("future value is : ", futureValue)
 	// fmt.Print("future value is : %.3f\nfuture value with inflation is : %.3f", futureValue, futureRealValue)
 	// fmt.Print(`future value is : %.3f\n
-
 	// future value with inflation is : %.3f`, futureValue, futureRealValue)
 	// fmt.Println("future value with inflation is : ", futureRealValue)
 	fmt.Print(formattedFV, formattedinflationFV)
