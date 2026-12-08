@@ -10,7 +10,6 @@ func main() {
 
 	var investmentAmount float64
 	var expectedReturnRate float64
-	//var expectedReturnRate = 5.5
 	var years float64
 
 	fmt.Print("please enter the invesetment amount : ")
@@ -25,6 +24,14 @@ func main() {
 	futureValue := investmentAmount * math.Pow(1+expectedReturnRate/100, years)
 	futureRealValue := futureValue / math.Pow(1+inflationRate/100, years)
 
-	fmt.Println(futureValue)
-	fmt.Println(futureRealValue)
+	formattedFV := fmt.Sprintf("future value is : %.3f\n", futureValue)
+	formattedinflationFV := fmt.Sprintf("future value with inflation is : %.3f", futureRealValue)
+	// fmt.Println("future value is : ", futureValue)
+	// fmt.Print("future value is : %.3f\nfuture value with inflation is : %.3f", futureValue, futureRealValue)
+	// fmt.Print(`future value is : %.3f\n
+
+	// future value with inflation is : %.3f`, futureValue, futureRealValue)
+	// fmt.Println("future value with inflation is : ", futureRealValue)
+	fmt.Print(formattedFV, formattedinflationFV)
+
 }
